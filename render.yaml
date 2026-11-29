@@ -4,7 +4,7 @@ services:
     name: l4-gr10-eta-review
     runtime: node
     plan: starter
-    buildCommand: npm install --ignore-scripts
+    buildCommand: unzip -o L4_V32_GitHub_Deployment.zip && npm install --ignore-scripts --no-audit --no-fund
     startCommand: node server/server.mjs
     healthCheckPath: /api/ping
     envVars:
